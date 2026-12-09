@@ -3,10 +3,19 @@
   "name": "アニメソング",
   "owner": "wes",
   "url": "https://open.spotify.com/playlist/2h21jaELSrCkMjjNQAyTVI",
-  "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c8d87c0d968be37365b108034",
-  "updated": "2026-12-08T19:06:33Z",
-  "total": 416,
+  "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c8d87c0d968be37365b108034",
+  "updated": "2026-12-09T21:45:05Z",
+  "total": 417,
   "tracks": [
+    {
+      "id": "65X2koe1LhDgQmRkNdJFv9",
+      "title": "AIZO",
+      "artists": "King Gnu",
+      "duration_ms": 215858,
+      "url": "https://open.spotify.com/track/65X2koe1LhDgQmRkNdJFv9",
+      "preview_url": null,
+      "added_at": "2026-12-09T19:38:41Z"
+    },
     {
       "id": "0C0yofbpECr2lGAiKhnVXA",
       "title": "あかねさす頃",
